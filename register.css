@@ -1,0 +1,102 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+
+    background-image: url("/src/cap.svg"), url("/src/on.svg");
+    background-position: calc(10% - 10%) calc(100% - 100%), calc(105% - 0%) calc(100% - 0%);
+    background-repeat: no-repeat;
+
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.form {
+    font-family: Poppins;
+    font-weight: 500;
+    font-size: 14px;
+
+
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.form input {
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    font-size: 14px;
+    outline: none;
+    margin-bottom: 23px;
+    /* transition: 0.3s; */
+}
+
+.title {
+
+    width: 380px;
+    height: 77px;
+
+    font-family: FONTSPRING DEMO - Integral CF Heavy;
+    font-weight: 900;
+    font-style: Regular;
+    font-size: 64px;
+    line-height: 100%;
+    letter-spacing: 3%;
+    text-align: center;
+    text-transform: uppercase;
+
+
+}
+
+/* 
+.form input:focus {
+    border-color: #667eea;
+    box-shadow: 0 0 5px rgba(102, 126, 234, 0.5);
+} */
+
+.btn {
+    width: 296px;
+    height: 44px;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: #000000;
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+    align-self: center;
+
+    box-shadow: 0px 4px 10px 0px #E9444B40;
+
+}
+
+.form input::placeholder {
+    font-family: Poppins;
+    font-weight: 300;
+    font-size: 14px;
+    color: #636364;
+}
+
+.text {
+    width: 216;
+    height: 15;
+    top: 607px;
+    left: 530px;
+    opacity: 1;
+    font-family: Poppins;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 10px;
+    line-height: 100%;
+    letter-spacing: 3%;
+    text-align: center;
+
+}
